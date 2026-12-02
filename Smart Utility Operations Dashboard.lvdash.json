@@ -1,0 +1,157 @@
+{
+  "datasets": [
+    {
+      "name": "470f9b4d",
+      "displayName": "fact_meter_readings",
+      "config": {
+        "version": "1.1",
+        "source": "nithins_smart_utility.gold.fact_meter_readings",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "1a10c444",
+      "displayName": "fact_watermark",
+      "config": {
+        "version": "1.1",
+        "source": "nithins_smart_utility.gold.fact_watermark",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "1f01a483",
+      "displayName": "gold_anomaly_summary",
+      "config": {
+        "version": "1.1",
+        "source": "nithins_smart_utility.gold.gold_anomaly_summary",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "8b824d06",
+      "displayName": "gold_billing_accuracy",
+      "config": {
+        "version": "1.1",
+        "source": "nithins_smart_utility.gold.gold_billing_accuracy",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "1a50a8d0",
+      "displayName": "gold_customer_priority",
+      "config": {
+        "version": "1.1",
+        "source": "nithins_smart_utility.gold.gold_customer_priority",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "83183270",
+      "displayName": "gold_regional_trends",
+      "config": {
+        "version": "1.1",
+        "source": "nithins_smart_utility.gold.gold_regional_trends",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "7bcf47bc",
+      "displayName": "pipeline_audit",
+      "config": {
+        "version": "1.1",
+        "source": "nithins_smart_utility.gold.pipeline_audit",
+        "dimensions": [
+          {
+            "expr": "source.*"
+          }
+        ],
+        "measures": [
+          {
+            "name": "count",
+            "expr": "COUNT(*)",
+            "comment": "Represents the total number of rows in the dataset. Use this measure to count all",
+            "displayName": "Count"
+          }
+        ]
+      }
+    }
+  ],
+  "uiSettings": {
+    "theme": {
+      "widgetHeaderAlignment": "ALIGNMENT_UNSPECIFIED"
+    },
+    "applyModeEnabled": false
+  }
+}
